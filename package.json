@@ -1,0 +1,17 @@
+{
+  "name": "student-market",
+  "version": "1.0.0",
+  "description": "Student marketplace with login, listings, cart, and server-side storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.4",
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1"
+  },
+  "private": true
+}
+
